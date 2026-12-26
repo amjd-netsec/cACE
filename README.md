@@ -1,7 +1,7 @@
 # cACE
-#A project to debug and organize ACLs to make them readable and consistent
-created as per the request of Prof. Mazen Alzyoud as project for the Discrete Mathematics course
-work in progress, updates will follow soon#
+A project to debug and organize ACLs to make them readable and consistent///////////////////////////////////////////////////////////////////////////////////
+created as per the request of Prof. Mazen Alzyoud as project for the Discrete Mathematics course////////////////////////////////////////////////////////////
+work in progress, updates will follow soon#/////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 usage manual:
 1- download then launch program1.cpp 
 2-Enter ACL name
